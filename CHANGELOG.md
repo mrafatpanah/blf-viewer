@@ -4,6 +4,12 @@ All notable changes to the **BLF Viewer** extension are documented here.
 
 ## Unreleased
 
+## [1.6.1] — 2026-12-03
+
+### Fixed
+
+- **Viewer stuck on “Parsing BLF file…”** — the webview script failed to parse because an unescaped `\n` in a template literal injected a raw newline into a string (TSV copy). The whole script was discarded, so the viewer never left its loading overlay. The escapes are fixed and a regression test now compiles the generated inline script.
+
 ## [1.5.0] — 2026-10-19
 
 ### Security

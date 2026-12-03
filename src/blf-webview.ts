@@ -1418,10 +1418,10 @@ function copySelectedAsTsv() {
         default: return '';
       }
     });
-    acc.push(cells.join('\t'));
+    acc.push(cells.join('\\t'));
     return acc;
   }, []);
-  copyText([showHeaders.join('\t'), ...body].join('\n'));
+  copyText([showHeaders.join('\\t'), ...body].join('\\n'));
 }
 
 // Context menu keyboard nav — intercept events in either menu/submenu
