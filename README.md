@@ -202,6 +202,10 @@ This extension does not contribute any configurable settings.
 
 ## Release Notes
 
+### 1.6.1
+
+Fixed the viewer staying on **Parsing BLF file…** forever: an unescaped newline in the generated webview script made the whole script fail to parse. A regression test now compiles the generated script.
+
 ### 1.5.0
 
 Hardening release. zlib containers are size-capped against decompression bombs, ISO-TP reassembly bounds First-Frame length and no longer copies the buffer on every Consecutive Frame, and the remaining webview HTML sinks are escaped. Marketplace listing refresh (keywords, categories, gallery banner) and the characterization test suite for malformed DBC/CDD files.
